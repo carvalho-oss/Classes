@@ -1,0 +1,38 @@
+from dataclasses import dataclass
+import os
+os.system('cls')
+
+@dataclass
+class Fornecedor:
+    nome: str
+    email:str
+    telefone:int
+    endereco:str
+
+
+quantidade_fornecedor = 2
+
+lista_fornecedores = []
+
+for i in range(quantidade_fornecedor):
+    novo_fornecedor = Fornecedor(
+        nome= input('Digte seu Nome: '),
+        email=input('Digite seu Email: '),
+        telefone= input('Digite seu Telefone: '),
+        endereco= input('Digite seu Endereço: ')
+    )
+
+lista_fornecedores.append(novo_fornecedor)
+
+arquivo = 'dados_fornecedor.cvs'
+with open(arquivo, 'a') as arquivo_fornecedor:
+    for fornecedor in lista_fornecedores:
+        arquivo_fornecedor.write(f'{fornecedor.nome}, {fornecedor.email}, {fornecedor.telefone},{fornecedor.endereco}\n')
+print('Fornecedor salvo com Sucesso! \n')
+
+print('\n EXIBINDO DADOS DOS CLIENTES')
+for clientes in lista_fornecedores:
+    print(f'Nome: {fornecedor.nome}')
+    print(f'Email: {fornecedor.email}')
+    print(f'Telefone: {fornecedor.telefone}')
+    print(f'Endereço: {fornecedor.telefone}')
