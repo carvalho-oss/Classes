@@ -1,0 +1,27 @@
+/* ZERAR AS CONFIGURAÇÕES DO NAVEGADOR. */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.body-index{
+    background-image: url(img/bg-1.webp);
+}
+.body-sobre{
+    background-image: url(img/bg-2.jpg);
+}
+.body-servico{
+    background-image: url(img/bg-3.jpg);
+}
+/* MUDA SOMENTE O TÍTULO. */
+h1 {
+    font-size: 40px;
+    color: rgb(14, 119, 119);
+
+}
